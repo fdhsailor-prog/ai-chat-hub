@@ -1,0 +1,8 @@
+{
+  "name": "ai-chat-hub-api",
+  "main": "ai-chat-hub-worker.mjs",
+  "compatibility_date": "2025-03-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  "ai": { "binding": "AI" }
+}
